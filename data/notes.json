@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "blue car"
+    },
+    {
+      "id": 1,
+      "name": "green car"
+    },
+    {
+      "id": 2,
+      "name": "red car"
+    },
+    {
+      "id": 3,
+      "name": "violet car"
+    },
+    {
+      "id": 4,
+      "name": "yellow car"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

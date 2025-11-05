@@ -1,0 +1,10 @@
+train: C:/ParkNear/camera_integration/data/images/train
+val: C:/ParkNear/camera_integration/data/images/val
+
+nc: 5
+names:
+  0: blue car
+  1: green car
+  2: red car
+  3: violet car
+  4: yellow car
